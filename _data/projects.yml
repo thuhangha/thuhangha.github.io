@@ -1,0 +1,126 @@
+# Danh sach du an tren trang /work/.
+# Them du an moi: chep mot khoi ben duoi, sua noi dung, dat anh vao images/projects/.
+# category: carbon | data | ai
+# image: de trong neu chua co anh, trang se hien o mau voi dong "stat".
+
+- title: Carbon footprint dashboard for garment manufacturing
+  year: '2025'
+  category: carbon
+  kind: Side project
+  role: Built solo
+  summary: Activity-based GHG inventory for a typical Vietnamese garment factory, built on simulated data and aligned with the GHG Protocol. Scope 1, 2 and 3 by activity and energy source, with filters and a ranking of the largest sources.
+  tools: Looker Studio, Google Sheets
+  image: /images/projects/ghg-garment-dashboard.jpg
+  links:
+  - label: Open dashboard
+    url: https://lookerstudio.google.com/reporting/452b9bc4-95cc-47ba-8605-99b40799e754/page/30jKF
+  - label: Project post
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7330411971156103168/
+- title: Vietnam solar potential and CO2 offset explorer
+  year: '2025'
+  category: carbon
+  kind: Side project
+  role: Built solo
+  summary: Province-level solar irradiation, usable area, potential output and avoided CO2 on an interactive map. GHI from the Global Solar Atlas and World Bank data, updated in 2025 to the new provincial map.
+  tools: Looker Studio, geospatial data
+  image: /images/projects/vietnam-solar-explorer.jpg
+  links:
+  - label: Open dashboard
+    url: https://lookerstudio.google.com/reporting/aa6d6e74-0ebe-4a5d-bf08-ed92c4208b7f/page/TsFJF
+  - label: Project post
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7328600016304922627/
+- title: Hybrid microgrid for An Bình Island
+  year: '2025'
+  category: carbon
+  kind: Side project
+  role: Built solo
+  summary: Solar PV, battery and diesel for an off-grid island of about 500 people, five scenarios in HOMER Pro. The best hybrid case cut electricity cost from 0.45 to 0.33 USD/kWh and CO2 by about half against diesel only.
+  tools: HOMER Pro, Vietnam Technology Catalogue 2023
+  image: /images/projects/anbinh-microgrid.jpg
+  links:
+  - label: Results post
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7342370750990794752/
+  - label: Series start
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7338022100424605696/
+- title: Clean energy for a rural school in Lạng Sơn
+  year: '2025'
+  category: carbon
+  kind: Side project
+  role: Built solo
+  summary: Off-grid versus grid-connected hybrid systems for a mountain school using 55 kWh a day. The off-grid design reaches about 75% renewable share but costs far more; the grid-connected design is the practical choice.
+  tools: HOMER Pro
+  image: /images/projects/langson-school-microgrid.jpg
+  links:
+  - label: Series start
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7322460460585230337/
+  - label: Lessons learned
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7325338528161181696/
+- title: Emission scenarios for Vietnam's construction materials sector
+  year: '2025'
+  category: carbon
+  kind: Bachelor thesis
+  role: Best Thesis Award, 9.8/10
+  summary: LEAP model for cement, bricks and ceramics under three scenarios to 2050. The NDC-aligned path cuts cumulative emissions from 3,164 to 2,256 Mt CO2 at a negative abatement cost of about 18 USD per tonne.
+  tools: LEAP
+  image: /images/projects/leap-construction-mac.jpg
+  links:
+  - label: Results post
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7393263703036497920/
+  - label: Thesis post
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7353344174965886976/
+- title: Mitigation pathways for Vietnam's cement sector
+  year: 2023 to 2025
+  category: carbon
+  kind: Research model
+  role: Model development, corresponding author
+  summary: Bottom-up LEAP model of clinker production, grinding and energy use, with business-as-usual and mitigation scenarios to 2050.
+  tools: LEAP
+  links:
+  - label: Paper (EEE-AM 2025)
+    url: https://ieeexplore.ieee.org/document/11473886
+  - label: Conference post
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7396804441909256192/
+  image: /images/projects/eeeam-presentation.jpg
+- title: SmartGHG, a GHG inventory tool for Vietnamese plants
+  year: 2024 to 2025
+  category: carbon
+  kind: Research tool
+  role: Technical team lead, team of 15
+  summary: Scope 1 and 2 calculations with Vietnam's own emission factors, reports in the Circular 38/2023 format. Piloted at six facilities in five sectors; validated at a 1,040 MW coal plant.
+  tools: Excel, VBA, IPCC 2006
+  stat: 6 facilities
+  links:
+  - label: Paper (ICGEA 2026)
+    url: https://doi.org/10.1109/ICGEA69553.2026.11642942
+- title: AI Train-the-Trainer 2026 with Google and VIA
+  year: '2026'
+  category: ai
+  kind: OpenSpaces
+  role: Project manager
+  summary: Managed the programme across two cities, from planning to delivery and reporting. About 100 master trainers took part, for an initiative that aims to reach 10,000 small businesses.
+  tools: Google AI tools
+  stat: ~100 master trainers
+- title: AI and digital skills courses for public officials
+  year: '2026'
+  category: ai
+  kind: OpenSpaces
+  role: Project manager and lead trainer
+  summary: Courses built around the daily work of each agency, from data summaries to AI-assisted writing and research, plus a smart village programme for businesses and community leaders.
+  tools: ChatGPT, NotebookLM
+  stat: 600+ learners
+- title: Reporting standards for a manufacturing group
+  year: 2025 to 2026
+  category: data
+  kind: Capital Packaging JSC
+  role: Business analyst
+  summary: ERP-based dashboards for production, sales, accounting and management, and automated workflows for recurring reports. Internal system, so no public screenshots.
+  tools: Power BI, Microsoft Fabric, SQL
+  stat: 50 to 70% less reporting time
+- title: BI package for an ERP vendor
+  year: '2025'
+  category: data
+  kind: InnoFlow
+  role: Data analyst
+  summary: Built most of the Looker Studio reporting package that the company sells with its ERP system.
+  tools: Looker Studio
+  stat: ERP + BI
