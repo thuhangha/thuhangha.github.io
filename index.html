@@ -10,171 +10,170 @@ permalink: /
 <title>Thu Hang Ha</title>
 <meta name="description" content="Thu Hang Ha (Hannah Ha): carbon data and applied AI for Vietnamese businesses. Co-founder of OpenSpaces, MSc Low Carbon at Shanghai Jiao Tong University.">
 <meta property="og:title" content="Thu Hang Ha">
-<meta property="og:description" content="Thu Hang Ha (Hannah Ha): carbon data and applied AI for Vietnamese businesses. Co-founder of OpenSpaces, MSc Low Carbon at Shanghai Jiao Tong University.">
+<meta property="og:description" content="Carbon data and applied AI for Vietnamese businesses. Co-founder of OpenSpaces, MSc Low Carbon at Shanghai Jiao Tong University.">
 <meta property="og:image" content="https://thuhangha.github.io/images/portrait.jpg">
 <link rel="canonical" href="https://thuhangha.github.io/">
 <link rel="alternate" hreflang="vi" href="https://thuhangha.github.io/vi/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F4F1EA}
-a{color:inherit}
-a:hover{opacity:.75}
+:root{--ink:#17231F;--green:#12302A;--moss:#1F5C46;--sand:#EAE2D2;--paper:#F4F1EA;--line:#D8D1C1;--muted:#5A615C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter Tight',system-ui,sans-serif;font-size:17px;line-height:1.55}
+a{color:inherit}a:hover{opacity:.75}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.serif{font-family:'Fraunces',Georgia,serif;font-weight:400}
+.mono{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.04em}
+.bar{border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:22px}
+.bar nav{display:flex;flex-wrap:wrap;gap:28px;font-size:15px}
+.bar nav a,.brand{text-decoration:none}
+.brand{font-family:'Fraunces',Georgia,serif;font-size:21px}
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:64px;align-items:end;padding:72px 0 56px}
+.hero h1{margin:0;font-size:clamp(44px,6.4vw,92px);line-height:.98;letter-spacing:-.03em;font-weight:300}
+.hero h1 em{font-style:italic;color:var(--moss)}
+.hero .intro{margin:36px 0 0;max-width:560px;font-size:19px;color:#3B4A44}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-block;padding:13px 22px;border:1px solid var(--ink);text-decoration:none;font-size:15px;font-weight:500;border-radius:2px}
+.btn.fill{background:var(--green);border-color:var(--green);color:#EFEBE1}
+.portrait{position:relative}
+.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.92)}
+.portrait figcaption{display:flex;justify-content:space-between;margin-top:10px;color:var(--muted)}
+.now{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.now div{padding:18px 20px 20px 0}
+.now b{display:block;font-weight:500;font-size:16px;margin-top:4px}
+.strip{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;padding:56px 0 0}
+.shot{display:block;text-decoration:none;background:#fff;border:1px solid var(--line)}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+.shot span{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;font-size:14px}
+.shot span i{font-style:normal;color:var(--muted)}
+section.block{padding:120px 0 0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:64px}
+.split h2{margin:0;font-size:44px;line-height:1.05;letter-spacing:-.02em}
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--ink)}
+.track{padding:24px 28px 8px 0}
+.track+.track{padding-left:28px;border-left:1px solid var(--line)}
+.track h3{margin:0 0 18px;font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--moss)}
+.track.ai h3{color:#8A5A14}
+.fig{display:flex;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.fig .n{flex:0 0 112px;font-family:'Fraunces',Georgia,serif;font-size:34px;line-height:1}
+.fig p{margin:0;font-size:15px;color:#3B4A44}
+.feature{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:center;padding:48px 0;border-bottom:1px solid var(--line)}
+.feature:first-of-type{border-top:1px solid var(--ink)}
+.feature img{width:100%;display:block;border:1px solid var(--line);background:#fff}
+.feature.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+.feature.flip .media{order:2}
+.feature h3{margin:10px 0 14px;font-size:30px;line-height:1.12;letter-spacing:-.01em}
+.feature p{margin:0 0 20px;color:#3B4A44}
+.tile{aspect-ratio:16/10;display:flex;flex-direction:column;justify-content:flex-end;padding:32px;background:var(--sand)}
+.tile .n{font-family:'Fraunces',Georgia,serif;font-size:56px;line-height:1;color:#7A4E10}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.pubs li:last-child{border-bottom:1px solid var(--line)}
+footer{margin-top:140px;background:var(--green);color:#EFEBE1}
+footer .wrap{padding-top:80px;padding-bottom:40px}
+footer .big{font-size:clamp(34px,4.4vw,60px);line-height:1.05;letter-spacing:-.02em;margin:0 0 28px;max-width:900px}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:64px;padding-top:20px;border-top:1px solid #2F4D45;font-size:14px;color:#A9BDB2}
+@media (max-width:900px){.hero,.split,.feature,.feature.flip{grid-template-columns:1fr}.feature.flip .media{order:0}.strip{grid-template-columns:1fr}.now{grid-template-columns:1fr 1fr}.tracks{grid-template-columns:1fr}.track+.track{padding-left:0;border-left:0}.portrait{max-width:380px}}
+@media (max-width:640px){.wrap{padding:0 20px}section.block{padding-top:80px}}
 </style>
-<style>@media (max-width:640px){h1{font-size:40px!important} .wrap{padding-left:20px!important;padding-right:20px!important}}</style>
 </head>
 <body>
-<div style="font-family: 'Inter Tight', system-ui, sans-serif; color: #17231F; background: #F4F1EA; font-size: 17px; line-height: 1.55">
 
-<div style="background: #12302A; color: #EFEBE1">
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 40px">
-<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 28px 0">
-<a href="/" style="font-family: 'Fraunces', Georgia, serif; font-size: 22px; text-decoration: none; color: #EFEBE1">Thu Hang Ha</a>
-<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
-<a href="/work/" style="text-decoration: none; color: #EFEBE1">Work</a>
-<a href="#about" style="text-decoration: none; color: #EFEBE1">About</a>
-<a href="#writing" style="text-decoration: none; color: #EFEBE1">Research</a>
-<a href="/cv/" style="text-decoration: none; color: #EFEBE1">CV</a>
-<a href="/vi/" style="text-decoration: none; color: #A9BDB2">Tiếng Việt</a>
-</nav>
-</header>
+<header class="bar"><div class="wrap">
+<a class="brand" href="/">Thu Hang Ha</a>
+<nav><a href="/work/">Work</a><a href="#research">Research</a><a href="/cv/">CV</a><a href="/vi/" style="color:var(--muted)">Tiếng Việt</a></nav>
+</div></header>
 
-<section style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding: 72px 0 88px">
-<div style="flex: 999 1 560px; min-width: 0">
-<p style="margin: 0 0 28px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #C9B98A">Carbon data and applied AI, Vietnam and China</p>
-<h1 style="margin: 0 0 32px; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 64px; line-height: 1.04; letter-spacing: -0.02em; max-width: 720px">Helping Vietnamese businesses measure their carbon and put AI to work.</h1>
-<p style="margin: 0 0 40px; font-size: 19px; line-height: 1.6; color: #C8D2CB; max-width: 600px">I build emission inventories and reporting systems for industry, and I manage applied AI programmes for businesses. Co-founder of OpenSpaces. MSc in Low Carbon at Shanghai Jiao Tong University.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="#work" style="display: inline-block; padding: 14px 24px; background: #EFEBE1; color: #12302A; text-decoration: none; font-weight: 500; font-size: 15px; border-radius: 2px">See selected work</a>
-<a href="mailto:thuhang215.fw@gmail.com" style="display: inline-block; padding: 13px 23px; border: 1px solid #6F8C80; color: #EFEBE1; text-decoration: none; font-weight: 500; font-size: 15px; border-radius: 2px">Get in touch</a>
+<main class="wrap">
+<section class="hero">
+<div>
+<p class="mono" style="margin:0 0 28px;color:var(--moss)">CARBON DATA &nbsp;/&nbsp; APPLIED AI &nbsp;/&nbsp; VIETNAM AND CHINA</p>
+<h1 class="serif">Helping Vietnamese businesses <em>measure their carbon</em> and put AI to work.</h1>
+<p class="intro">I build emission inventories and reporting systems for industry, and I manage applied AI programmes for businesses. Co-founder of OpenSpaces. MSc in Low Carbon at Shanghai Jiao Tong University.</p>
+<div class="cta"><a class="btn fill" href="/work/">See the work</a><a class="btn" href="/files/CV_HaThuHang.pdf">Download CV</a></div>
 </div>
-</div>
-<div style="flex: 1 1 300px; max-width: 380px">
-<img src="/images/portrait.jpg" alt="Portrait of Thu Hang Ha" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 2px">
-</div>
+<figure class="portrait" style="margin:0">
+<img src="/images/portrait.jpg" alt="Portrait of Thu Hang Ha">
+<figcaption class="mono"><span>THU HANG HA (HANNAH)</span><span>SHANGHAI</span></figcaption>
+</figure>
 </section>
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); border-top: 1px solid #2F4D45">
-<div style="padding: 24px 24px 28px 0"><div style="font-size: 13px; color: #A9BDB2; margin-bottom: 6px">Now</div><div style="font-size: 16px">Co-founder, OpenSpaces</div></div>
-<div style="padding: 24px 24px 28px 0"><div style="font-size: 13px; color: #A9BDB2; margin-bottom: 6px">Studying</div><div style="font-size: 16px">MSc Low Carbon, SJTU</div></div>
-<div style="padding: 24px 24px 28px 0"><div style="font-size: 13px; color: #A9BDB2; margin-bottom: 6px">Graduated</div><div style="font-size: 16px">Valedictorian, HUST 2025</div></div>
-<div style="padding: 24px 0 28px 0"><div style="font-size: 13px; color: #A9BDB2; margin-bottom: 6px">Based in</div><div style="font-size: 16px">Shanghai, China</div></div>
-</div>
-</div>
+<div class="now">
+<div><span class="mono" style="color:var(--muted)">NOW</span><b>Co-founder, OpenSpaces</b></div>
+<div><span class="mono" style="color:var(--muted)">STUDYING</span><b>MSc Low Carbon, SJTU</b></div>
+<div><span class="mono" style="color:var(--muted)">GRADUATED</span><b>Valedictorian, HUST 2025</b></div>
+<div><span class="mono" style="color:var(--muted)">PUBLISHED</span><b>7 papers, 2 in IEEE</b></div>
 </div>
 
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 40px">
-
-<section id="about" style="padding: 112px 0 40px; display: flex; flex-wrap: wrap; gap: 40px 64px">
-<h2 style="flex: 1 1 280px; margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em">Two tracks, one direction</h2>
-<p style="flex: 2 1 520px; margin: 0; font-size: 20px; line-height: 1.6; color: #3B4A44">Low-carbon work gives me the depth: inventories, scenarios, the rules exporters now have to meet. AI and operations work gives me the reach: getting tools and habits to stick inside real teams. Most of what I do sits where the two meet.</p>
-</section>
-
-<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 24px; padding-bottom: 112px">
-<div style="background: #E3E9E2; padding: 40px; border-radius: 2px">
-<p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #3F6656">Track one</p>
-<h3 style="margin: 0 0 32px; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 30px">Carbon and energy data</h3>
-<div style="display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; gap: 20px; align-items: baseline; border-top: 1px solid #B9C8BE; padding-top: 18px"><span style="flex: 0 0 120px; font-family: 'Fraunces', Georgia, serif; font-size: 36px; line-height: 1; color: #1F5C46">6</span><span style="font-size: 16px">industrial facilities in five sectors piloted our localized GHG inventory tool</span></div>
-<div style="display: flex; gap: 20px; align-items: baseline; border-top: 1px solid #B9C8BE; padding-top: 18px"><span style="flex: 0 0 120px; font-family: 'Fraunces', Georgia, serif; font-size: 36px; line-height: 1; color: #1F5C46">Hours</span><span style="font-size: 16px">not weeks, to run an inventory at a 1,040 MW coal plant</span></div>
-<div style="display: flex; gap: 20px; align-items: baseline; border-top: 1px solid #B9C8BE; padding-top: 18px"><span style="flex: 0 0 120px; font-family: 'Fraunces', Georgia, serif; font-size: 36px; line-height: 1; color: #1F5C46">~70%</span><span style="font-size: 16px">less time on recurring reports in a packaging group</span></div>
+<div class="strip">
+<a class="shot" href="https://lookerstudio.google.com/reporting/452b9bc4-95cc-47ba-8605-99b40799e754/page/30jKF" target="_blank" rel="noopener"><img src="/images/projects/ghg-garment-dashboard.jpg" alt="Garment factory carbon dashboard"><span>Carbon footprint dashboard <i>Live</i></span></a>
+<a class="shot" href="https://lookerstudio.google.com/reporting/aa6d6e74-0ebe-4a5d-bf08-ed92c4208b7f/page/TsFJF" target="_blank" rel="noopener"><img src="/images/projects/vietnam-solar-explorer.jpg" alt="Vietnam solar explorer"><span>Solar and CO2 explorer <i>Live</i></span></a>
+<a class="shot" href="/work/"><img src="/images/projects/anbinh-microgrid.jpg" alt="Island microgrid scenarios"><span>Island microgrid model <i>HOMER</i></span></a>
 </div>
+
+<section class="block split" id="about">
+<h2 class="serif">Two tracks,<br>one direction.</h2>
+<div>
+<p style="margin:0 0 40px;font-size:20px;color:#3B4A44">Low-carbon work gives me the depth: inventories, scenarios, the rules exporters now have to meet. AI and operations work gives me the reach: getting tools and habits to stick inside real teams.</p>
+<div class="tracks">
+<div class="track"><h3>Carbon and energy data</h3>
+<div class="fig"><span class="n" style="color:var(--moss)">6</span><p>facilities in five sectors piloted our GHG inventory tool</p></div>
+<div class="fig"><span class="n" style="color:var(--moss)">Hours</span><p>not weeks, for an inventory at a 1,040 MW coal plant</p></div>
+<div class="fig"><span class="n" style="color:var(--moss)">~70%</span><p>less time on recurring reports in a packaging group</p></div>
 </div>
-<div style="background: #EAE2D2; padding: 40px; border-radius: 2px">
-<p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #7A5A26">Track two</p>
-<h3 style="margin: 0 0 32px; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 30px">Applied AI and digital transformation</h3>
-<div style="display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; gap: 20px; align-items: baseline; border-top: 1px solid #D3C4A6; padding-top: 18px"><span style="flex: 0 0 120px; font-family: 'Fraunces', Georgia, serif; font-size: 36px; line-height: 1; color: #8A5A14">~100</span><span style="font-size: 16px">master trainers in the Google and VIA AI Train-the-Trainer programme, which I managed</span></div>
-<div style="display: flex; gap: 20px; align-items: baseline; border-top: 1px solid #D3C4A6; padding-top: 18px"><span style="flex: 0 0 120px; font-family: 'Fraunces', Georgia, serif; font-size: 36px; line-height: 1; color: #8A5A14">600+</span><span style="font-size: 16px">officials, business owners and village leaders in AI and digital skills courses I taught as lead trainer in 2026</span></div>
+<div class="track ai"><h3>Applied AI</h3>
+<div class="fig"><span class="n" style="color:#8A5A14">~100</span><p>master trainers in the Google and VIA AI Train-the-Trainer programme, which I managed</p></div>
+<div class="fig"><span class="n" style="color:#8A5A14">600+</span><p>officials, business owners and village leaders taught in 2026</p></div>
+</div>
 </div>
 </div>
 </section>
 
-<section id="work" style="padding-bottom: 112px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
-<h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 40px; letter-spacing: -0.01em">Selected work</h2>
-<a href="/work/" style="font-size: 15px">All projects and dashboards</a>
+<section class="block" id="work">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:32px">
+<h2 class="serif" style="margin:0;font-size:44px;letter-spacing:-.02em">Selected work</h2>
+<a href="/work/" style="font-size:15px">All 11 projects</a>
+</div>
 
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
-
-<article style="background: #FBFAF6; border: 1px solid #DDD7C9; border-radius: 2px; display: flex; flex-direction: column">
-<div style="background: #E3E9E2; height: 220px; display: flex; align-items: flex-end; justify-content: center; gap: 28px; padding: 36px 28px 0; box-sizing: border-box">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><div style="width: 56px; height: 150px; background: #9FB5A8"></div><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #3F6656; padding-bottom: 10px">Before</span></div>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><div style="width: 56px; height: 14px; background: #1F5C46"></div><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #3F6656; padding-bottom: 10px">With tool</span></div>
-</div>
-<div style="padding: 28px">
-<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6F68">Energy Efficiency Lab, HUST, 2024 to 2025</p>
-<h3 style="margin: 0 0 12px; font-size: 21px; font-weight: 600; line-height: 1.3">SmartGHG, a GHG inventory tool built for Vietnamese plants</h3>
-<p style="margin: 0; font-size: 15px; color: #3B4A44">I led a 15-person team. The tool uses national emission factors and outputs the Circular 38/2023 report format.</p>
-</div>
+<article class="feature">
+<div class="media"><img src="/images/projects/ghg-garment-dashboard.jpg" alt="Carbon footprint dashboard for garment manufacturing"></div>
+<div><span class="mono" style="color:var(--muted)">2025, SIDE PROJECT</span>
+<h3 class="serif">A carbon footprint dashboard anyone can open</h3>
+<p>Activity-based GHG inventory for a typical garment factory: Scope 1, 2 and 3 by activity and energy source, with filters and a ranking of the largest sources. Built on simulated data, aligned with the GHG Protocol.</p>
+<a class="btn" href="https://lookerstudio.google.com/reporting/452b9bc4-95cc-47ba-8605-99b40799e754/page/30jKF" target="_blank" rel="noopener">Open dashboard</a></div>
 </article>
 
-<article style="background: #FBFAF6; border: 1px solid #DDD7C9; border-radius: 2px; display: flex; flex-direction: column">
-<div aria-hidden="true" style="background: #EAE2D2; height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 28px; box-sizing: border-box">
-<div style="display: flex; gap: 10px"><span style="width: 22px; height: 22px; border-radius: 50%; background: #12302A"></span></div>
-<div style="display: flex; gap: 10px"><span style="width: 18px; height: 18px; border-radius: 50%; background: #8A5A14"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #8A5A14"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #8A5A14"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #8A5A14"></span></div>
-<div style="display: flex; gap: 8px"><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #C1955A"></span></div>
-<div style="display: flex; gap: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #D3B180"></span></div>
-</div>
-<div style="padding: 28px">
-<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6F68">OpenSpaces, 2026, project manager</p>
-<h3 style="margin: 0 0 12px; font-size: 21px; font-weight: 600; line-height: 1.3">AI Train-the-Trainer 2026, with Google and the Vietnam Internet Association</h3>
-<p style="margin: 0; font-size: 15px; color: #3B4A44">I managed the programme across two cities, from planning to delivery and reporting. About 100 master trainers took part, for an initiative that aims to reach 10,000 small businesses.</p>
-</div>
+<article class="feature flip">
+<div class="media"><div class="tile"><span class="mono" style="color:#7A4E10;margin-bottom:10px">OPENSPACES, 2026</span><span class="n">~100 master trainers</span></div></div>
+<div><span class="mono" style="color:var(--muted)">PROJECT MANAGER</span>
+<h3 class="serif">AI Train-the-Trainer 2026, with Google and the Vietnam Internet Association</h3>
+<p>I managed the programme across two cities, from planning to delivery and reporting, for an initiative that aims to reach 10,000 small businesses.</p>
+<a class="btn" href="/work/">More programmes</a></div>
 </article>
 
-<article style="background: #FBFAF6; border: 1px solid #DDD7C9; border-radius: 2px; display: flex; flex-direction: column">
-<div aria-hidden="true" style="background: #12302A; height: 220px; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 28px 40px; box-sizing: border-box">
-<div style="display: flex; align-items: center; gap: 12px"><span style="flex: 0 0 64px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #A9BDB2">Production</span><span style="height: 12px; width: 78%; background: #C9B98A"></span></div>
-<div style="display: flex; align-items: center; gap: 12px"><span style="flex: 0 0 64px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #A9BDB2">Energy</span><span style="height: 12px; width: 52%; background: #6F8C80"></span></div>
-<div style="display: flex; align-items: center; gap: 12px"><span style="flex: 0 0 64px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #A9BDB2">Materials</span><span style="height: 12px; width: 64%; background: #EFEBE1"></span></div>
-<div style="display: flex; align-items: center; gap: 12px"><span style="flex: 0 0 64px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #A9BDB2">Finance</span><span style="height: 12px; width: 40%; background: #C9B98A"></span></div>
-</div>
-<div style="padding: 28px">
-<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6F68">Capital Packaging JSC, 2025 to 2026</p>
-<h3 style="margin: 0 0 12px; font-size: 21px; font-weight: 600; line-height: 1.3">One reporting standard for a manufacturing group</h3>
-<p style="margin: 0; font-size: 15px; color: #3B4A44">Power BI and Microsoft Fabric dashboards on top of the ERP for every department, with automated report workflows.</p>
-</div>
+<article class="feature">
+<div class="media"><img src="/images/projects/leap-construction-mac.jpg" alt="Abatement cost against emission reduction for two scenarios"></div>
+<div><span class="mono" style="color:var(--muted)">BACHELOR THESIS, 9.8/10</span>
+<h3 class="serif">Emission scenarios for Vietnam's construction materials sector</h3>
+<p>A LEAP model for cement, bricks and ceramics to 2050. The NDC-aligned path cuts cumulative emissions from 3,164 to 2,256 Mt CO2 at a negative abatement cost.</p>
+<a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7393263703036497920/" target="_blank" rel="noopener">Read the results</a></div>
 </article>
-
-</div>
 </section>
 
-<section id="writing" style="padding-bottom: 112px; display: flex; flex-wrap: wrap; gap: 40px 64px; border-top: 1px solid #CFC8B8; padding-top: 64px">
-<div style="flex: 1 1 280px">
-<h2 style="margin: 0 0 12px; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 32px">Research</h2>
-<p style="margin: 0; font-size: 15px; color: #5A615C">Conference papers from my work at HUST. <a href="https://orcid.org/0009-0002-8252-5021">Full list on ORCID</a>.</p>
-</div>
-<ul style="flex: 2 1 520px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0">
-<li style="padding: 18px 0; border-top: 1px solid #DDD7C9; display: flex; flex-wrap: wrap; gap: 6px 20px; justify-content: space-between">
-<span style="flex: 1 1 420px; font-size: 16px">A localized tool for GHG emission inventory for thermal power plants in Vietnam</span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6F68"><a href="https://doi.org/10.1109/ICGEA69553.2026.11642942">ICGEA 2026</a>, first author</span>
-</li>
-<li style="padding: 18px 0; border-top: 1px solid #DDD7C9; border-bottom: 1px solid #DDD7C9; display: flex; flex-wrap: wrap; gap: 6px 20px; justify-content: space-between">
-<span style="flex: 1 1 420px; font-size: 16px">Potential model for GHG emissions estimation in Vietnam's cement sector using LEAP</span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #6A6F68"><a href="https://ieeexplore.ieee.org/document/11473886">EEE-AM 2025</a>, corresponding author</span>
-</li>
+<section class="block split" id="research">
+<div><h2 class="serif" style="font-size:36px">Research</h2><p style="color:var(--muted);font-size:15px;margin:12px 0 0">Conference papers from my work at HUST. <a href="/cv/">Full list on the CV page</a>.</p></div>
+<ul class="pubs">
+<li><span>A localized tool for GHG emission inventory for thermal power plants in Vietnam</span><span class="mono" style="color:var(--muted)"><a href="https://doi.org/10.1109/ICGEA69553.2026.11642942">ICGEA 2026</a>, FIRST AUTHOR</span></li>
+<li><span>Potential model for GHG emissions estimation in Vietnam's cement sector using LEAP</span><span class="mono" style="color:var(--muted)"><a href="https://ieeexplore.ieee.org/document/11473886">EEE-AM 2025</a>, CORRESPONDING</span></li>
 </ul>
 </section>
+</main>
 
-</div>
-
-<footer style="background: #12302A; color: #EFEBE1">
-<div style="max-width: 1200px; margin: 0 auto; padding: 72px 40px 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
-<div style="flex: 1 1 420px">
-<p style="margin: 0 0 20px; font-family: 'Fraunces', Georgia, serif; font-size: 36px; line-height: 1.15; max-width: 560px">Working on carbon data, AI adoption, or both?</p>
-<a href="mailto:thuhang215.fw@gmail.com" style="font-size: 18px">thuhang215.fw@gmail.com</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #C8D2CB">
-<a href="https://www.linkedin.com/in/hhaang215">LinkedIn</a>
-<a href="https://orcid.org/0009-0002-8252-5021">ORCID</a>
-<a href="https://github.com/thuhangha">GitHub</a>
-</div>
-</div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 40px 32px; font-size: 13px; color: #8FA79B">Thu Hang Ha (Hannah Ha), updated December 2026</div>
-</footer>
-
-</div>
+<footer><div class="wrap">
+<p class="big serif">Working on carbon data, AI adoption, or both? Let's talk.</p>
+<a class="btn" style="border-color:#EFEBE1" href="mailto:thuhang215.fw@gmail.com">thuhang215.fw@gmail.com</a>
+<div class="row"><span><a href="https://www.linkedin.com/in/hhaang215">LinkedIn</a> &nbsp; <a href="https://orcid.org/0009-0002-8252-5021">ORCID</a> &nbsp; <a href="https://github.com/thuhangha">GitHub</a></span><span>Thu Hang Ha (Hannah Ha), updated December 2026</span></div>
+</div></footer>
 </body>
 </html>
