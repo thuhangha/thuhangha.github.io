@@ -1,0 +1,115 @@
+---
+layout: null
+permalink: /work/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work | Thu Hang Ha</title>
+<meta name="description" content="Projects, dashboards and programmes by Thu Hang Ha (Hannah Ha): carbon and energy data, business intelligence and applied AI.">
+<meta property="og:title" content="Work | Thu Hang Ha">
+<meta property="og:image" content="https://thuhangha.github.io/images/projects/ghg-garment-dashboard.jpg">
+<link rel="canonical" href="https://thuhangha.github.io/work/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F1EA;color:#17231F;font-family:'Inter Tight',system-ui,sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit}a:hover{opacity:.75}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.top{background:#12302A;color:#EFEBE1}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:28px 0}
+.nav a{text-decoration:none;color:#EFEBE1}
+.brand{font-family:'Fraunces',Georgia,serif;font-size:22px}
+.links{display:flex;flex-wrap:wrap;gap:28px;font-size:15px}
+.mono{font-family:'JetBrains Mono',monospace}
+h1{margin:0 0 20px;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:56px;line-height:1.05;letter-spacing:-.02em}
+.lead{margin:0;font-size:19px;color:#C8D2CB;max-width:640px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;padding:40px 0 32px}
+.filters button{font:inherit;font-size:14px;padding:10px 18px;border:1px solid #B9B2A2;background:transparent;color:#17231F;border-radius:2px;cursor:pointer;min-height:44px}
+.filters button[aria-pressed=true]{background:#12302A;border-color:#12302A;color:#EFEBE1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px;padding-bottom:96px}
+.card{background:#FBFAF6;border:1px solid #DDD7C9;border-radius:2px;display:flex;flex-direction:column;overflow:hidden}
+.thumb{aspect-ratio:16/9;background:#E3E9E2;display:block;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.tile{aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;box-sizing:border-box}
+.tile .stat{font-family:'Fraunces',Georgia,serif;font-size:34px;line-height:1.1}
+.c-carbon{background:#E3E9E2;color:#1F5C46}.c-data{background:#12302A;color:#EFEBE1}.c-ai{background:#EAE2D2;color:#7A4E10}
+.body{padding:24px 26px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.meta{font-size:12px;color:#5E655F;display:flex;flex-wrap:wrap;gap:4px 14px}
+.card h2{margin:0;font-size:20px;font-weight:600;line-height:1.3}
+.sum{margin:0;font-size:15px;color:#3B4A44}
+.tools{font-size:13px;color:#5E655F}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.actions a{font-size:14px;font-weight:500;text-decoration:none;padding:9px 14px;border:1px solid #12302A;border-radius:2px}
+.foot{background:#12302A;color:#C8D2CB}
+.foot .wrap{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:14px}
+@media (max-width:640px){h1{font-size:40px}.wrap{padding-left:20px;padding-right:20px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">
+<div class="wrap">
+<header class="nav">
+<a class="brand" href="/">Thu Hang Ha</a>
+<nav class="links">
+<a href="/work/">Work</a>
+<a href="/#writing">Research</a>
+<a href="/cv/">CV</a>
+<a href="/vi/" style="color:#A9BDB2">Tiếng Việt</a>
+</nav>
+</header>
+<section style="padding:48px 0 64px">
+<h1>Work</h1>
+<p class="lead">Dashboards, tools, models and programmes I have built or led. Open a dashboard to use it live.</p>
+</section>
+</div>
+</div>
+
+<main class="wrap">
+<div class="filters" role="group" aria-label="Filter projects">
+<button type="button" data-f="all" aria-pressed="true">All</button>
+<button type="button" data-f="carbon" aria-pressed="false">Carbon and energy</button>
+<button type="button" data-f="data" aria-pressed="false">Data and BI</button>
+<button type="button" data-f="ai" aria-pressed="false">Applied AI</button>
+</div>
+
+<div class="grid">
+{% for p in site.data.projects %}
+<article class="card" data-c="{{ p.category }}">
+{% if p.image %}
+<a class="thumb" href="{% if p.links %}{{ p.links[0].url }}{% else %}#{% endif %}" target="_blank" rel="noopener"><img src="{{ p.image }}" alt="Screenshot: {{ p.title }}" loading="lazy"></a>
+{% else %}
+<div class="tile c-{{ p.category }}" aria-hidden="true"><span class="mono" style="font-size:12px;opacity:.8;margin-bottom:8px">{{ p.kind }}</span><span class="stat">{{ p.stat }}</span></div>
+{% endif %}
+<div class="body">
+<div class="meta mono"><span>{{ p.year }}</span><span>{{ p.kind }}</span><span>{{ p.role }}</span></div>
+<h2>{{ p.title }}</h2>
+<p class="sum">{{ p.summary }}</p>
+{% if p.tools %}<div class="tools">{{ p.tools }}</div>{% endif %}
+{% if p.links %}<div class="actions">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}</div>{% endif %}
+</div>
+</article>
+{% endfor %}
+</div>
+</main>
+
+<footer class="foot">
+<div class="wrap">
+<a href="mailto:thuhang215.fw@gmail.com">thuhang215.fw@gmail.com</a>
+<span><a href="https://www.linkedin.com/in/hhaang215">LinkedIn</a>, <a href="https://orcid.org/0009-0002-8252-5021">ORCID</a>, <a href="https://github.com/thuhangha">GitHub</a></span>
+</div>
+</footer>
+
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');
+    document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('.card').forEach(function(c){c.style.display=(f==='all'||c.getAttribute('data-c')===f)?'':'none'});
+  });
+});
+</script>
+</body>
+</html>
